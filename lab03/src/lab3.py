@@ -1,18 +1,22 @@
-
-import time, statistics, torch, torch.nn as nn, torch.nn.functional as F
+import os, json, time, random, statistics
+import numpy as np, torch, torch.nn as nn, torch.nn.functional as F
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
 from torch.utils.data import DataLoader, random_split
 from torchvision import datasets, transforms
 from torchinfo import summary
 from thop import profile
 
-torch.manual_seed(0)
+# Seeds (required: 42)
+random.seed(42); np.random.seed(42); torch.manual_seed(42); torch.cuda.manual_seed_all(42)
 dev = "cuda" if torch.cuda.is_available() else "cpu"
+OUT = "lab03/results"; os.makedirs(OUT, exist_ok=True)
 
 # 1. Data
 tf = transforms.Compose([transforms.ToTensor(), transforms.Normalize((0.2860,), (0.3530,))])
-full = datasets.FashionMNIST("data", train=True, download=True, transform=tf)
-test = datasets.FashionMNIST("data", train=False, download=True, transform=tf)
-train, val = random_split(full, [55000, 5000], generator=torch.Generator().manual_seed(0))
+full = datasets.FashionMNIST(root="data", train=True, download=True, transform=tf)
+test = datasets.FashionMNIST(root="data", train=False, download=True, transform=tf)
+train, val = random_split(full, [55000, 5000], generator=torch.Generator().manual_seed(42))
 tl = DataLoader(train, 128, shuffle=True)
 vl = DataLoader(val, 128)
 te = DataLoader(test, 128)
@@ -34,35 +38,47 @@ class ViT(nn.Module):
         s.head = nn.Linear(64, 10)
     def forward(s, x):
         B = x.size(0)
-        p = x.unfold(2,7,7).unfold(3,7,7)          
-        p = p.reshape(B, 16, 49)                   
-        return s.head(s.enc(s.proj(p)).mean(1))    
+        p = x.unfold(2,7,7).unfold(3,7,7).reshape(B, 16, 49)   # 16 patches of 7x7
+        return s.head(s.enc(s.proj(p)).mean(1))                # mean pool
 
 models = {"MLP": mlp, "CNN": cnn, "Attn": ViT()}
 for m in models.values(): m.to(dev)
 
-# 3a. Params
+# 3a. Parameters + torchinfo summaries
+P = {}
 for n, m in models.items():
-    summary(m, input_size=(1,1,28,28), verbose=0)
-    print(n, sum(p.numel() for p in m.parameters()))
+    s = summary(m, input_size=(1,1,28,28), verbose=0)
+    print(s)
+    open(f"{OUT}/{n}_summary.txt", "w").write(str(s))
+    P[n] = sum(p.numel() for p in m.parameters())
+print("params", P)
 
-
-lin  = 2*784*256                       
-conv = 2*3*3*16*32*14*14               
+# 3b. Hand-calculated FLOPs (FLOPs = 2 x MACs), one layer each
 seq, d = 16, 64
-qkv   = 2*seq*d*(3*d)                  
-score = 2*seq*seq*d                    
-av    = 2*seq*seq*d                    
-outp  = 2*seq*d*d                      
-ffn   = 2*seq*d*128*2                  
-print(lin, conv, qkv+score+av+outp+ffn)   
+hand = {
+    "Linear 784->256": 2*784*256,
+    "Conv2d 16->32 (14x14 out)": 2*3*3*16*32*14*14,
+    "Attn QKV": 2*seq*d*3*d,
+    "Attn scores": 2*seq*seq*d,
+    "Attn x V": 2*seq*seq*d,
+    "Attn out proj": 2*seq*d*d,
+    "FFN (2 linears)": 2*seq*d*128*2,
+}
+hand["Attn layer total"] = sum(hand[k] for k in
+    ["Attn QKV","Attn scores","Attn x V","Attn out proj","FFN (2 linears)"])
+print("hand FLOPs", hand)
 
-
+# 3c. thop (reports MACs; x2 for FLOPs)
+thop_res = {}
 for n, m in models.items():
-    macs, params = profile(m, inputs=(torch.randn(1,1,28,28).to(dev),), verbose=False)
-    print(n, "thop MACs", macs, "-> FLOPs", 2*macs)
+    try:
+        macs, _ = profile(m, inputs=(torch.randn(1,1,28,28).to(dev),), verbose=False)
+        thop_res[n] = {"MACs": macs, "FLOPs_x2": 2*macs}
+    except Exception as e:
+        thop_res[n] = {"error": str(e)}
+print("thop", thop_res)
 
-
+# 3d. Latency: warm-up, then median of 100 (bs=1) and 20 (bs=128)
 @torch.no_grad()
 def latency(m, bs, runs):
     m.eval(); x = torch.randn(bs,1,28,28, device=dev)
@@ -75,10 +91,10 @@ def latency(m, bs, runs):
         ts.append((time.perf_counter()-t)*1000)
     return statistics.median(ts)
 
-lat = {n: (latency(m,1,100), latency(m,128,20)) for n, m in models.items()}
-print(lat)
+lat = {n: {"bs1_ms": latency(m,1,100), "bs128_ms": latency(m,128,20)} for n, m in models.items()}
+print("latency", lat)
 
-# 4. Train
+# 4. Train 5 epochs, Adam lr=1e-3
 def evaluate(m, loader):
     m.eval(); c = 0
     with torch.no_grad():
@@ -95,19 +111,21 @@ for n, m in models.items():
             opt.zero_grad()
             F.cross_entropy(m(x.to(dev)), y.to(dev)).backward()
             opt.step()
-        print(n, ep, "val", evaluate(m, vl))
-    acc[n] = evaluate(m, te)
-print(acc)
+        print(n, "epoch", ep, "val_acc", round(evaluate(m, vl), 4), flush=True)
+    acc[n] = round(evaluate(m, te), 4)
+print("test acc", acc)
 
-
-import matplotlib.pyplot as plt
-P = {n: sum(p.numel() for p in m.parameters()) for n, m in models.items()}
+# 5. Plots
 fig, ax = plt.subplots(1, 2, figsize=(10,4))
 for n in models:
     ax[0].scatter(P[n], acc[n], s=80); ax[0].annotate(n, (P[n], acc[n]))
-    ax[1].scatter(lat[n][0], acc[n], s=80); ax[1].annotate(n, (lat[n][0], acc[n]))
-ax[0].set(xlabel="Params", ylabel="Test acc", title="Acc vs params")
-ax[1].set(xlabel="Latency bs=1 (ms)", ylabel="Test acc", title="Acc vs latency")
-plt.tight_layout(); plt.savefig("tradeoff.png")
+    ax[1].scatter(lat[n]["bs1_ms"], acc[n], s=80); ax[1].annotate(n, (lat[n]["bs1_ms"], acc[n]))
+ax[0].set(xlabel="Parameters", ylabel="Test accuracy", title="Accuracy vs parameters")
+ax[1].set(xlabel="Latency, batch 1 (ms)", ylabel="Test accuracy", title="Accuracy vs latency")
+plt.tight_layout(); plt.savefig(f"{OUT}/tradeoff.png", dpi=150)
 
-plt.savefig("results/tradeoff.png")
+# Save every number
+with open(f"{OUT}/metrics.json", "w") as f:
+    json.dump({"params": P, "hand_flops": hand, "thop": thop_res,
+               "latency_ms": lat, "test_acc": acc}, f, indent=2)
+print("saved to", OUT)
