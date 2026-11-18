@@ -1,0 +1,4 @@
+layer,hand_flops,thop_flops,thop_over_hand
+Linear 784->256 (MLP layer 1),401408,401408.000,1.000
+"Conv2d 16->32, 3x3, out 14x14 (CNN layer 2)",1806336,1806336.000,1.000
+"Transformer encoder layer (seq 16, d 64, ff 128)",1114112,0.000,0.000
