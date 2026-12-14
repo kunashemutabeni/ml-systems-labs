@@ -1,0 +1,6 @@
+phase,time_s,share_%
+data_loading,2.735,21.065
+forward,2.759,21.254
+backward,7.302,56.247
+optimizer_step,0.174,1.342
+"other (loop, profiler overhead)",0.012,0.092

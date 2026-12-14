@@ -1,0 +1,49 @@
+{
+  "model_file": "cnn.onnx",
+  "model_version": "cnn-fp32-onnx-v1",
+  "source": "Lab 3 CNN weights, exported to ONNX in Lab 8 (onnx_fp32_ort variant)",
+  "input_schema": {
+    "field": "image",
+    "shape": [
+      28,
+      28
+    ],
+    "dtype": "float32",
+    "range": [
+      0.0,
+      1.0
+    ],
+    "meaning": "grayscale pixels divided by 255 (0 = black, 1 = white)"
+  },
+  "output_schema": {
+    "probabilities": "10 floats summing to 1, one per class",
+    "labels": [
+      "T-shirt/top",
+      "Trouser",
+      "Pullover",
+      "Dress",
+      "Coat",
+      "Sandal",
+      "Shirt",
+      "Sneaker",
+      "Bag",
+      "Ankle boot"
+    ]
+  },
+  "normalize_mean": 0.286,
+  "normalize_std": 0.353,
+  "lab8_test_accuracy": 0.8865,
+  "regression_threshold": 0.8665,
+  "labels": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ]
+}

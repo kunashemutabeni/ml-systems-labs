@@ -1,0 +1,6 @@
+num_workers,startup_s,loader_only_samples_s,compute_only_samples_s,training_samples_s,training_min,training_max,est_epoch_s,bottleneck
+0,0.0,28285.1,6024.9,4941.1,4883.4,4994.6,11.1,compute
+1,1.8,26938.2,6024.9,5864.7,5822.0,5962.0,11.2,compute
+2,3.7,51170.0,6024.9,5992.0,5987.3,5999.5,12.8,compute
+4,7.5,87824.8,6024.9,5939.7,5751.5,5945.0,16.7,compute
+8,15.0,115737.8,6024.9,5467.9,4875.9,5991.0,25.1,compute

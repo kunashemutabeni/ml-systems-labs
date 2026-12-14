@@ -1,5 +1,3 @@
-# Lab 3: build an MLP, a CNN and a small Transformer, then compare their size,
-# FLOPs, speed and accuracy on Fashion-MNIST
 
 import random
 import statistics
@@ -50,9 +48,6 @@ def load_data():
     )
 
 
-# ---------- FLOPs by hand (Ch. 4 formulas; 1 multiply-add = 2 FLOPs; biases, ReLU,
-# pooling, softmax and LayerNorm are left out) ----------
-
 def linear_flops(n_in, n_out, rows=1):
     return 2 * n_in * n_out * rows
 
@@ -82,7 +77,6 @@ def hand_model_flops():
 
 
 def thop_flops(module, x):
-    # thop reports multiply-adds (MACs); x2 to get FLOPs
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         macs, _ = profile(module, inputs=(x,), verbose=False)
@@ -95,7 +89,7 @@ def thop_flops(module, x):
 
 
 def layer_comparison():
-    # One layer of each type: hand formula vs thop
+
     enc = nn.TransformerEncoderLayer(64, 4, 128, batch_first=True).eval()
     parts, enc_hand = encoder_layer_flops()
     rows = [
@@ -112,7 +106,6 @@ def layer_comparison():
     return df, parts_df
 
 
-# ---------- speed ----------
 
 def median_ms(model, x, repeats, warmup=10):
     with torch.no_grad():
@@ -126,7 +119,6 @@ def median_ms(model, x, repeats, warmup=10):
     return statistics.median(times) * 1000
 
 
-# ---------- training ----------
 
 def accuracy(model, loader):
     model.eval()
@@ -185,12 +177,11 @@ def plot(results):
 def main():
     set_seeds()
     RESULTS.mkdir(parents=True, exist_ok=True)
-    torch.set_num_threads(torch.get_num_threads())  # use the default, recorded below
+    torch.set_num_threads(torch.get_num_threads())  
     print("Threads:", torch.get_num_threads(), "| device: CPU")
 
     train_dl, val_dl, test_dl = load_data()
 
-    # Hand vs thop for one layer of each type
     layers, enc_parts = layer_comparison()
     layers.to_csv(RESULTS / "layer_flops.csv", index=False, float_format="%.3f")
     enc_parts.to_csv(RESULTS / "encoder_layer_flops_breakdown.csv", index=False)

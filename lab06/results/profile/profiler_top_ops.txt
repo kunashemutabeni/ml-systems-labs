@@ -1,0 +1,38 @@
+One epoch, 430 batches of 128, num_workers=0, profiled wall 12.98 s, same epoch without profiler 12.04 s
+
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                               backward         0.47%      61.496ms        56.30%        7.302s      16.982ms           430  
+autograd::engine::evaluate_function: ConvolutionBack...        -0.61%  -78688.000us        52.22%        6.773s       7.875ms           860  
+                                   ConvolutionBackward0         0.66%      85.066ms        52.18%        6.768s       7.870ms           860  
+                             aten::convolution_backward        48.70%        6.317s        52.17%        6.766s       7.868ms           860  
+                                                forward        -0.91%  -118644.000us        21.27%        2.759s       6.417ms           430  
+                                           data_loading         0.03%       3.483ms        21.08%        2.735s       6.360ms           430  
+enumerate(DataLoader)#_SingleProcessDataLoaderIter._...        17.65%        2.289s        21.06%        2.731s       6.352ms           430  
+                                           aten::conv2d         0.82%     105.765ms        12.49%        1.620s       1.884ms           860  
+                                      aten::convolution        -0.45%  -57952.000us        12.48%        1.619s       1.883ms           860  
+                                     aten::_convolution         0.53%      68.604ms        12.46%        1.615s       1.878ms           860  
+                      aten::_nnpack_spatial_convolution        12.43%        1.612s        12.43%        1.613s       1.875ms           860  
+                                       aten::max_pool2d         0.50%      64.701ms         6.45%     836.483ms     972.655us           860  
+                          aten::max_pool2d_with_indices         6.44%     835.279ms         6.44%     835.279ms     971.255us           860  
+                                              aten::sum         2.83%     367.282ms         2.86%     370.649ms       3.356us        110430  
+autograd::engine::evaluate_function: MaxPool2DWithIn...        -0.05%   -6197.000us         1.61%     208.511ms     242.455us           860  
+                          MaxPool2DWithIndicesBackward0         0.09%      11.162ms         1.58%     204.958ms     238.323us           860  
+                 aten::max_pool2d_with_indices_backward         0.95%     123.789ms         1.57%     203.546ms     236.681us           860  
+     autograd::engine::evaluate_function: ReluBackward0        -0.01%   -1752.000us         1.52%     196.839ms     228.883us           860  
+                                          ReluBackward0         0.05%       6.578ms         1.50%     194.445ms     226.099us           860  
+                               aten::threshold_backward         1.48%     192.253ms         1.48%     192.253ms     223.550us           860  
+                                             aten::relu         0.03%       4.006ms         1.37%     177.067ms     205.892us           860  
+                                         optimizer_step         0.35%      45.127ms         1.34%     174.233ms     405.193us           430  
+                                        aten::clamp_min         1.33%     173.061ms         1.33%     173.061ms     201.234us           860  
+                                               aten::to         0.72%      93.970ms         1.23%     159.083ms       0.402us        396180  
+                               Optimizer.step#Adam.step         0.56%      72.563ms         0.96%     125.121ms     290.979us           430  
+                                              aten::div         0.67%      87.286ms         0.92%     119.869ms       2.082us         57580  
+                                               aten::eq         0.43%      55.999ms         0.88%     114.657ms       2.085us         55000  
+                                         aten::_to_copy         0.58%      75.832ms         0.60%      78.468ms       0.448us        175320  
+                                           aten::select         0.60%      77.215ms         0.60%      78.102ms       0.203us        385000  
+                                            aten::fill_         0.57%      73.551ms         0.57%      73.551ms       0.658us        111720  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 12.970s
+

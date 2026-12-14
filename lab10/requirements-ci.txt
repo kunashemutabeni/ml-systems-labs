@@ -1,0 +1,8 @@
+# Only what the Lab 10 service and tests need (no torch: the service runs the ONNX model)
+numpy==1.26.4
+scipy==1.13.1
+onnxruntime==1.18.0
+fastapi==0.111.0
+uvicorn==0.30.1
+httpx==0.27.0
+pytest==8.2.2

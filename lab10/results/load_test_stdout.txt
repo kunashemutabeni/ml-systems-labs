@@ -1,0 +1,67 @@
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /predict                                                                       29317     0(0.00%) |      0       0      59      1 |  984.67        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     29317     0(0.00%) |      0       0      59      1 |  984.67        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /predict                                                                                1      1      1      1      1      1      1      2      8     46     60  29317
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              1      1      1      1      1      1      1      2      8     46     60  29317
+
+[2026-12-16 17:48:53,250] Kunashes-MacBook-Air/WARNING/root: CPU usage above 90%! This may constrain your throughput and may even give inconsistent response time measurements! See https://docs.locust.io/en/stable/running-distributed.html for how to distribute the load over multiple CPU cores or machines
+[2026-12-16 17:49:18,064] Kunashes-MacBook-Air/WARNING/locust.runners: CPU usage was too high at some point during the test! See https://docs.locust.io/en/stable/running-distributed.html for how to distribute the load over multiple CPU cores or machines
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /predict                                                                       56400     0(0.00%) |      4       1      40      4 | 1891.84        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     56400     0(0.00%) |      4       1      40      4 | 1891.84        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /predict                                                                                4      5      5      5      6      6      8     11     26     36     41  56400
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              4      5      5      5      6      6      8     11     26     36     41  56400
+
+[2026-12-16 17:49:25,663] Kunashes-MacBook-Air/WARNING/root: CPU usage above 90%! This may constrain your throughput and may even give inconsistent response time measurements! See https://docs.locust.io/en/stable/running-distributed.html for how to distribute the load over multiple CPU cores or machines
+[2026-12-16 17:49:50,485] Kunashes-MacBook-Air/WARNING/locust.runners: CPU usage was too high at some point during the test! See https://docs.locust.io/en/stable/running-distributed.html for how to distribute the load over multiple CPU cores or machines
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /predict                                                                       59103     0(0.00%) |     20       4     115     21 | 1981.75        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     59103     0(0.00%) |     20       4     115     21 | 1981.75        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /predict                                                                               21     24     25     26     28     31     36     39     88    110    120  59103
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             21     24     25     26     28     31     36     39     88    110    120  59103
+
+[2026-12-16 17:49:58,138] Kunashes-MacBook-Air/WARNING/root: CPU usage above 90%! This may constrain your throughput and may even give inconsistent response time measurements! See https://docs.locust.io/en/stable/running-distributed.html for how to distribute the load over multiple CPU cores or machines
+[2026-12-16 17:50:22,978] Kunashes-MacBook-Air/WARNING/locust.runners: CPU usage was too high at some point during the test! See https://docs.locust.io/en/stable/running-distributed.html for how to distribute the load over multiple CPU cores or machines
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /predict                                                                       54121     0(0.00%) |     45      10     375     43 | 1813.56        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     54121     0(0.00%) |     45      10     375     43 | 1813.56        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /predict                                                                               43     48     52     54     64     81    120    150    320    360    380  54121
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             43     48     52     54     64     81    120    150    320    360    380  54121
+
+{'users': 1, 'requests': 28618, 'failures': 0, 'throughput_rps': 986.6071718208784, 'client_p50_ms': 1.0, 'client_p95_ms': 1.0, 'client_p99_ms': 2.0, 'server_p50_ms': 0.0867, 'server_p95_ms': 0.106, 'server_p99_ms': 0.18918400000000002}
+{'users': 10, 'requests': 54928, 'failures': 0, 'throughput_rps': 1892.4897956454456, 'client_p50_ms': 4.0, 'client_p95_ms': 6.0, 'client_p99_ms': 11.0, 'server_p50_ms': 0.1778, 'server_p95_ms': 0.6132549999999996, 'server_p99_ms': 0.9586819999999993}
+{'users': 50, 'requests': 57621, 'failures': 0, 'throughput_rps': 1981.7208123766636, 'client_p50_ms': 21.0, 'client_p95_ms': 31.0, 'client_p99_ms': 39.0, 'server_p50_ms': 0.4131, 'server_p95_ms': 1.64935, 'server_p99_ms': 2.3346399999999994}
+{'users': 100, 'requests': 52780, 'failures': 0, 'throughput_rps': 1808.637321253516, 'client_p50_ms': 43.0, 'client_p95_ms': 83.0, 'client_p99_ms': 160.0, 'server_p50_ms': 0.2923, 'server_p95_ms': 2.2162399999999987, 'server_p99_ms': 3.432455999999994}
+ users  requests  failures  throughput_rps  client_p50_ms  client_p95_ms  client_p99_ms  server_p50_ms  server_p95_ms  server_p99_ms  offline_p50_ms  offline_p95_ms  offline_p99_ms
+     1     28618         0      986.607172            1.0            1.0            2.0         0.0867       0.106000       0.189184          0.0258          0.0506          0.0742
+    10     54928         0     1892.489796            4.0            6.0           11.0         0.1778       0.613255       0.958682          0.0258          0.0506          0.0742
+    50     57621         0     1981.720812           21.0           31.0           39.0         0.4131       1.649350       2.334640          0.0258          0.0506          0.0742
+   100     52780         0     1808.637321           43.0           83.0          160.0         0.2923       2.216240       3.432456          0.0258          0.0506          0.0742

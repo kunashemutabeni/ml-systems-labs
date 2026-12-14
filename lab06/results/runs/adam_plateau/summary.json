@@ -1,0 +1,15 @@
+{
+  "run_name": "adam_plateau",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9082,
+  "best_val_acc": 0.9082,
+  "throughput_mean": 5391.33852213882,
+  "epoch_s_mean": 10.22442397084087,
+  "data_s_mean": 0.12881201452109964,
+  "compute_s_mean": 10.095611956319772,
+  "rss_baseline_mb": 448.546875,
+  "rss_peak_mb": 494.765625,
+  "rss_increase_mb": 46.21875,
+  "test_acc": 0.9028
+}

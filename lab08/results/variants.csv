@@ -1,0 +1,5 @@
+variant,test_acc,size_kb,latency_p50_ms,latency_p95_ms,backend
+baseline_fp32,0.8865,82.7344,0.0863,0.2733,qnnpack
+dynamic_quant_int8,0.8860,37.4844,0.1825,0.3406,qnnpack
+static_quant_int8,0.8847,25.3633,0.2536,0.2819,qnnpack
+onnx_fp32_ort,0.8865,81.4092,0.0282,0.0644,qnnpack

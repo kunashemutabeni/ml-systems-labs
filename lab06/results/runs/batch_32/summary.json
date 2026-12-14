@@ -1,0 +1,15 @@
+{
+  "run_name": "batch_32",
+  "stopped_early": false,
+  "epochs_done": 5,
+  "final_val_acc": 0.906,
+  "best_val_acc": 0.906,
+  "throughput_mean": 4991.63204956282,
+  "epoch_s_mean": 11.075486608175561,
+  "data_s_mean": 0.652710234420374,
+  "compute_s_mean": 10.422776373755188,
+  "rss_baseline_mb": 448.0625,
+  "rss_peak_mb": 542.375,
+  "rss_increase_mb": 94.3125,
+  "test_acc": 0.9035
+}

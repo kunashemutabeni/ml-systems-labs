@@ -1,0 +1,15 @@
+{
+  "run_name": "resume_interrupted",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9062,
+  "best_val_acc": 0.9062,
+  "throughput_mean": 5627.224521530914,
+  "epoch_s_mean": 9.776977154263296,
+  "data_s_mean": 0.12073952632490545,
+  "compute_s_mean": 9.65623762793839,
+  "rss_baseline_mb": 446.015625,
+  "rss_peak_mb": 537.6875,
+  "rss_increase_mb": 91.671875,
+  "test_acc": 0.9005
+}

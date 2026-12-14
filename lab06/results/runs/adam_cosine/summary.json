@@ -1,0 +1,15 @@
+{
+  "run_name": "adam_cosine",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9062,
+  "best_val_acc": 0.9062,
+  "throughput_mean": 5332.312755832599,
+  "epoch_s_mean": 10.373670870857314,
+  "data_s_mean": 0.1347521906485781,
+  "compute_s_mean": 10.238918680208736,
+  "rss_baseline_mb": 447.84375,
+  "rss_peak_mb": 494.015625,
+  "rss_increase_mb": 46.171875,
+  "test_acc": 0.9005
+}

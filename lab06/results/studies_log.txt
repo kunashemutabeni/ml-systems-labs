@@ -1,0 +1,882 @@
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+>> train.py --set run_name=workers_0 --set train.epochs=3 --set data.num_workers=0
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_0] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 13.8s (data 2.6s) 3985 samples/s
+[workers_0] epoch 2: loss 0.3514 val_acc 0.8764 lr 1.00e-03 22.4s (data 4.4s) 2457 samples/s
+[workers_0] epoch 3: loss 0.3088 val_acc 0.8826 lr 1.00e-03 26.7s (data 5.8s) 2061 samples/s
+{
+  "run_name": "workers_0",
+  "stopped_early": false,
+  "epochs_done": 3,
+  "final_val_acc": 0.8826,
+  "best_val_acc": 0.8826,
+  "throughput_mean": 2834.413379525877,
+  "epoch_s_mean": 20.955908374628052,
+  "data_s_mean": 4.25592576743414,
+  "compute_s_mean": 16.699982607193913,
+  "rss_baseline_mb": 448.96875,
+  "rss_peak_mb": 506.359375,
+  "rss_increase_mb": 57.390625,
+  "test_acc": 0.8872
+}
+{'run_name': 'workers_0', 'stopped_early': False, 'epochs_done': 3, 'final_val_acc': 0.8826, 'best_val_acc': 0.8826, 'throughput_mean': 2834.413379525877, 'epoch_s_mean': 20.955908374628052, 'data_s_mean': 4.25592576743414, 'compute_s_mean': 16.699982607193913, 'rss_baseline_mb': 448.96875, 'rss_peak_mb': 506.359375, 'rss_increase_mb': 57.390625, 'test_acc': 0.8872}
+>> train.py --set run_name=workers_1 --set train.epochs=3 --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_1] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 15.9s (data 0.2s) 3451 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_1] epoch 2: loss 0.3514 val_acc 0.8764 lr 1.00e-03 16.4s (data 0.2s) 3359 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_1] epoch 3: loss 0.3088 val_acc 0.8826 lr 1.00e-03 13.7s (data 0.2s) 4023 samples/s
+{
+  "run_name": "workers_1",
+  "stopped_early": false,
+  "epochs_done": 3,
+  "final_val_acc": 0.8826,
+  "best_val_acc": 0.8826,
+  "throughput_mean": 3611.14862436051,
+  "epoch_s_mean": 15.32704777806066,
+  "data_s_mean": 0.18068595385799804,
+  "compute_s_mean": 15.146361824202662,
+  "rss_baseline_mb": 448.265625,
+  "rss_peak_mb": 539.234375,
+  "rss_increase_mb": 90.96875,
+  "test_acc": 0.8872
+}
+{'run_name': 'workers_1', 'stopped_early': False, 'epochs_done': 3, 'final_val_acc': 0.8826, 'best_val_acc': 0.8826, 'throughput_mean': 3611.14862436051, 'epoch_s_mean': 15.32704777806066, 'data_s_mean': 0.18068595385799804, 'compute_s_mean': 15.146361824202662, 'rss_baseline_mb': 448.265625, 'rss_peak_mb': 539.234375, 'rss_increase_mb': 90.96875, 'test_acc': 0.8872}
+>> train.py --set run_name=workers_2 --set train.epochs=3 --set data.num_workers=2
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_2] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 16.9s (data 0.2s) 3245 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_2] epoch 2: loss 0.3514 val_acc 0.8764 lr 1.00e-03 14.6s (data 0.2s) 3774 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_2] epoch 3: loss 0.3088 val_acc 0.8826 lr 1.00e-03 12.6s (data 0.2s) 4380 samples/s
+{
+  "run_name": "workers_2",
+  "stopped_early": false,
+  "epochs_done": 3,
+  "final_val_acc": 0.8826,
+  "best_val_acc": 0.8826,
+  "throughput_mean": 3799.5096167168617,
+  "epoch_s_mean": 14.693910639034584,
+  "data_s_mean": 0.18626522940273085,
+  "compute_s_mean": 14.507645409631854,
+  "rss_baseline_mb": 397.328125,
+  "rss_peak_mb": 436.140625,
+  "rss_increase_mb": 38.8125,
+  "test_acc": 0.8872
+}
+{'run_name': 'workers_2', 'stopped_early': False, 'epochs_done': 3, 'final_val_acc': 0.8826, 'best_val_acc': 0.8826, 'throughput_mean': 3799.5096167168617, 'epoch_s_mean': 14.693910639034584, 'data_s_mean': 0.18626522940273085, 'compute_s_mean': 14.507645409631854, 'rss_baseline_mb': 397.328125, 'rss_peak_mb': 436.140625, 'rss_increase_mb': 38.8125, 'test_acc': 0.8872}
+>> train.py --set run_name=workers_4 --set train.epochs=3 --set data.num_workers=4
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_4] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 13.2s (data 0.2s) 4165 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_4] epoch 2: loss 0.3514 val_acc 0.8764 lr 1.00e-03 14.9s (data 0.2s) 3693 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_4] epoch 3: loss 0.3088 val_acc 0.8826 lr 1.00e-03 14.4s (data 0.2s) 3820 samples/s
+{
+  "run_name": "workers_4",
+  "stopped_early": false,
+  "epochs_done": 3,
+  "final_val_acc": 0.8826,
+  "best_val_acc": 0.8826,
+  "throughput_mean": 3892.8353896952035,
+  "epoch_s_mean": 14.164818625276288,
+  "data_s_mean": 0.18601853928218284,
+  "compute_s_mean": 13.978800085994104,
+  "rss_baseline_mb": 448.21875,
+  "rss_peak_mb": 494.4375,
+  "rss_increase_mb": 46.21875,
+  "test_acc": 0.8872
+}
+{'run_name': 'workers_4', 'stopped_early': False, 'epochs_done': 3, 'final_val_acc': 0.8826, 'best_val_acc': 0.8826, 'throughput_mean': 3892.8353896952035, 'epoch_s_mean': 14.164818625276288, 'data_s_mean': 0.18601853928218284, 'compute_s_mean': 13.978800085994104, 'rss_baseline_mb': 448.21875, 'rss_peak_mb': 494.4375, 'rss_increase_mb': 46.21875, 'test_acc': 0.8872}
+>> train.py --set run_name=workers_8 --set train.epochs=3 --set data.num_workers=8
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_8] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 12.6s (data 0.2s) 4370 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_8] epoch 2: loss 0.3514 val_acc 0.8764 lr 1.00e-03 12.6s (data 0.2s) 4354 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[workers_8] epoch 3: loss 0.3088 val_acc 0.8826 lr 1.00e-03 13.7s (data 0.3s) 4026 samples/s
+{
+  "run_name": "workers_8",
+  "stopped_early": false,
+  "epochs_done": 3,
+  "final_val_acc": 0.8826,
+  "best_val_acc": 0.8826,
+  "throughput_mean": 4250.209110644075,
+  "epoch_s_mean": 12.959063930126527,
+  "data_s_mean": 0.21704203418145576,
+  "compute_s_mean": 12.742021895945072,
+  "rss_baseline_mb": 447.171875,
+  "rss_peak_mb": 485.671875,
+  "rss_increase_mb": 38.5,
+  "test_acc": 0.8872
+}
+{'run_name': 'workers_8', 'stopped_early': False, 'epochs_done': 3, 'final_val_acc': 0.8826, 'best_val_acc': 0.8826, 'throughput_mean': 4250.209110644075, 'epoch_s_mean': 12.959063930126527, 'data_s_mean': 0.21704203418145576, 'compute_s_mean': 12.742021895945072, 'rss_baseline_mb': 447.171875, 'rss_peak_mb': 485.671875, 'rss_increase_mb': 38.5, 'test_acc': 0.8872}
+>> train.py --set run_name=batch_32 --set train.epochs=5 --set train.batch_size=32 --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_32] epoch 1: loss 0.4326 val_acc 0.8650 lr 1.00e-03 14.9s (data 0.4s) 3691 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_32] epoch 2: loss 0.2965 val_acc 0.8816 lr 1.00e-03 14.3s (data 0.4s) 3850 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_32] epoch 3: loss 0.2592 val_acc 0.8956 lr 1.00e-03 13.9s (data 0.4s) 3956 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_32] epoch 4: loss 0.2377 val_acc 0.8970 lr 1.00e-03 14.5s (data 0.4s) 3786 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_32] epoch 5: loss 0.2189 val_acc 0.9060 lr 1.00e-03 14.5s (data 0.5s) 3795 samples/s
+{
+  "run_name": "batch_32",
+  "stopped_early": false,
+  "epochs_done": 5,
+  "final_val_acc": 0.906,
+  "best_val_acc": 0.906,
+  "throughput_mean": 3815.6206718736007,
+  "epoch_s_mean": 14.421853858185932,
+  "data_s_mean": 0.4376895172521472,
+  "compute_s_mean": 13.984164340933784,
+  "rss_baseline_mb": 447.90625,
+  "rss_peak_mb": 536.75,
+  "rss_increase_mb": 88.84375,
+  "test_acc": 0.9035
+}
+{'run_name': 'batch_32', 'stopped_early': False, 'epochs_done': 5, 'final_val_acc': 0.906, 'best_val_acc': 0.906, 'throughput_mean': 3815.6206718736007, 'epoch_s_mean': 14.421853858185932, 'data_s_mean': 0.4376895172521472, 'compute_s_mean': 13.984164340933784, 'rss_baseline_mb': 447.90625, 'rss_peak_mb': 536.75, 'rss_increase_mb': 88.84375, 'test_acc': 0.9035}
+>> train.py --set run_name=batch_64 --set train.epochs=5 --set train.batch_size=64 --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_64] epoch 1: loss 0.4715 val_acc 0.8600 lr 1.00e-03 13.1s (data 0.3s) 4206 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_64] epoch 2: loss 0.3199 val_acc 0.8832 lr 1.00e-03 13.0s (data 0.2s) 4228 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_64] epoch 3: loss 0.2776 val_acc 0.8956 lr 1.00e-03 12.9s (data 0.2s) 4269 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_64] epoch 4: loss 0.2547 val_acc 0.8932 lr 1.00e-03 12.8s (data 0.2s) 4290 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_64] epoch 5: loss 0.2368 val_acc 0.8954 lr 1.00e-03 13.3s (data 0.2s) 4135 samples/s
+{
+  "run_name": "batch_64",
+  "stopped_early": false,
+  "epochs_done": 5,
+  "final_val_acc": 0.8954,
+  "best_val_acc": 0.8956,
+  "throughput_mean": 4225.343671499972,
+  "epoch_s_mean": 13.018838616367429,
+  "data_s_mean": 0.2460641079582274,
+  "compute_s_mean": 12.772774508409203,
+  "rss_baseline_mb": 447.6875,
+  "rss_peak_mb": 493.859375,
+  "rss_increase_mb": 46.171875,
+  "test_acc": 0.8971
+}
+{'run_name': 'batch_64', 'stopped_early': False, 'epochs_done': 5, 'final_val_acc': 0.8954, 'best_val_acc': 0.8956, 'throughput_mean': 4225.343671499972, 'epoch_s_mean': 13.018838616367429, 'data_s_mean': 0.2460641079582274, 'compute_s_mean': 12.772774508409203, 'rss_baseline_mb': 447.6875, 'rss_peak_mb': 493.859375, 'rss_increase_mb': 46.171875, 'test_acc': 0.8971}
+>> train.py --set run_name=batch_128 --set train.epochs=5 --set train.batch_size=128 --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_128] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 12.5s (data 0.1s) 4399 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_128] epoch 2: loss 0.3514 val_acc 0.8764 lr 1.00e-03 18.5s (data 0.3s) 2966 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_128] epoch 3: loss 0.3088 val_acc 0.8826 lr 1.00e-03 10.5s (data 0.2s) 5246 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_128] epoch 4: loss 0.2818 val_acc 0.8862 lr 1.00e-03 10.8s (data 0.1s) 5071 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_128] epoch 5: loss 0.2633 val_acc 0.8944 lr 1.00e-03 11.2s (data 0.1s) 4898 samples/s
+{
+  "run_name": "batch_128",
+  "stopped_early": false,
+  "epochs_done": 5,
+  "final_val_acc": 0.8944,
+  "best_val_acc": 0.8944,
+  "throughput_mean": 4516.127819576944,
+  "epoch_s_mean": 12.720437758322806,
+  "data_s_mean": 0.16794130159541965,
+  "compute_s_mean": 12.552496456727386,
+  "rss_baseline_mb": 448.234375,
+  "rss_peak_mb": 501.625,
+  "rss_increase_mb": 53.390625,
+  "test_acc": 0.8926
+}
+{'run_name': 'batch_128', 'stopped_early': False, 'epochs_done': 5, 'final_val_acc': 0.8944, 'best_val_acc': 0.8944, 'throughput_mean': 4516.127819576944, 'epoch_s_mean': 12.720437758322806, 'data_s_mean': 0.16794130159541965, 'compute_s_mean': 12.552496456727386, 'rss_baseline_mb': 448.234375, 'rss_peak_mb': 501.625, 'rss_increase_mb': 53.390625, 'test_acc': 0.8926}
+>> train.py --set run_name=batch_256 --set train.epochs=5 --set train.batch_size=256 --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_256] epoch 1: loss 0.6140 val_acc 0.8428 lr 1.00e-03 14.4s (data 0.1s) 3823 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_256] epoch 2: loss 0.3828 val_acc 0.8654 lr 1.00e-03 10.4s (data 0.1s) 5300 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_256] epoch 3: loss 0.3392 val_acc 0.8768 lr 1.00e-03 10.0s (data 0.1s) 5526 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_256] epoch 4: loss 0.3099 val_acc 0.8802 lr 1.00e-03 11.1s (data 0.1s) 4966 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_256] epoch 5: loss 0.2926 val_acc 0.8844 lr 1.00e-03 10.5s (data 0.1s) 5228 samples/s
+{
+  "run_name": "batch_256",
+  "stopped_early": false,
+  "epochs_done": 5,
+  "final_val_acc": 0.8844,
+  "best_val_acc": 0.8844,
+  "throughput_mean": 4968.64303837012,
+  "epoch_s_mean": 11.262523166835308,
+  "data_s_mean": 0.09502365374937653,
+  "compute_s_mean": 11.167499513085932,
+  "rss_baseline_mb": 447.890625,
+  "rss_peak_mb": 494.0625,
+  "rss_increase_mb": 46.171875,
+  "test_acc": 0.8843
+}
+{'run_name': 'batch_256', 'stopped_early': False, 'epochs_done': 5, 'final_val_acc': 0.8844, 'best_val_acc': 0.8844, 'throughput_mean': 4968.64303837012, 'epoch_s_mean': 11.262523166835308, 'data_s_mean': 0.09502365374937653, 'compute_s_mean': 11.167499513085932, 'rss_baseline_mb': 447.890625, 'rss_peak_mb': 494.0625, 'rss_increase_mb': 46.171875, 'test_acc': 0.8843}
+>> train.py --set run_name=batch_512 --set train.epochs=5 --set train.batch_size=512 --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_512] epoch 1: loss 0.7547 val_acc 0.8164 lr 1.00e-03 12.7s (data 0.1s) 4345 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_512] epoch 2: loss 0.4284 val_acc 0.8476 lr 1.00e-03 9.0s (data 0.1s) 6125 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_512] epoch 3: loss 0.3789 val_acc 0.8610 lr 1.00e-03 9.2s (data 0.1s) 5963 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_512] epoch 4: loss 0.3457 val_acc 0.8682 lr 1.00e-03 9.8s (data 0.1s) 5628 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[batch_512] epoch 5: loss 0.3253 val_acc 0.8786 lr 1.00e-03 10.1s (data 0.1s) 5448 samples/s
+{
+  "run_name": "batch_512",
+  "stopped_early": false,
+  "epochs_done": 5,
+  "final_val_acc": 0.8786,
+  "best_val_acc": 0.8786,
+  "throughput_mean": 5502.0032993068035,
+  "epoch_s_mean": 10.145533250039444,
+  "data_s_mean": 0.06794823328964412,
+  "compute_s_mean": 10.077585016749799,
+  "rss_baseline_mb": 448.1875,
+  "rss_peak_mb": 509.25,
+  "rss_increase_mb": 61.0625,
+  "test_acc": 0.8805
+}
+{'run_name': 'batch_512', 'stopped_early': False, 'epochs_done': 5, 'final_val_acc': 0.8786, 'best_val_acc': 0.8786, 'throughput_mean': 5502.0032993068035, 'epoch_s_mean': 10.145533250039444, 'data_s_mean': 0.06794823328964412, 'compute_s_mean': 10.077585016749799, 'rss_baseline_mb': 448.1875, 'rss_peak_mb': 509.25, 'rss_increase_mb': 61.0625, 'test_acc': 0.8805}
+>> train.py --set run_name=sgd_step --set train.epochs=10 --set optimizer.name=sgd --set optimizer.lr=0.05 --set scheduler.name=step --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 1: loss 0.4781 val_acc 0.8716 lr 5.00e-02 12.7s (data 0.2s) 4324 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 2: loss 0.3073 val_acc 0.8844 lr 5.00e-02 13.6s (data 0.2s) 4044 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 3: loss 0.2745 val_acc 0.8964 lr 5.00e-02 10.2s (data 0.1s) 5377 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 4: loss 0.2591 val_acc 0.8826 lr 5.00e-02 9.8s (data 0.1s) 5619 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 5: loss 0.2109 val_acc 0.9024 lr 1.50e-02 10.5s (data 0.1s) 5221 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 6: loss 0.2009 val_acc 0.9048 lr 1.50e-02 9.1s (data 0.1s) 6019 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 7: loss 0.1944 val_acc 0.9080 lr 1.50e-02 9.4s (data 0.1s) 5823 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 8: loss 0.1901 val_acc 0.9064 lr 1.50e-02 9.1s (data 0.1s) 6028 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 9: loss 0.1734 val_acc 0.9104 lr 4.50e-03 9.6s (data 0.1s) 5753 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_step] epoch 10: loss 0.1708 val_acc 0.9094 lr 4.50e-03 10.0s (data 0.1s) 5523 samples/s
+{
+  "run_name": "sgd_step",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9094,
+  "best_val_acc": 0.9104,
+  "throughput_mean": 5373.093057321329,
+  "epoch_s_mean": 10.409651041706093,
+  "data_s_mean": 0.12544115046039223,
+  "compute_s_mean": 10.2842098912457,
+  "rss_baseline_mb": 448.328125,
+  "rss_peak_mb": 501.65625,
+  "rss_increase_mb": 53.328125,
+  "test_acc": 0.9107
+}
+{'run_name': 'sgd_step', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.9094, 'best_val_acc': 0.9104, 'throughput_mean': 5373.093057321329, 'epoch_s_mean': 10.409651041706093, 'data_s_mean': 0.12544115046039223, 'compute_s_mean': 10.2842098912457, 'rss_baseline_mb': 448.328125, 'rss_peak_mb': 501.65625, 'rss_increase_mb': 53.328125, 'test_acc': 0.9107}
+>> train.py --set run_name=sgd_cosine --set train.epochs=10 --set optimizer.name=sgd --set optimizer.lr=0.05 --set scheduler.name=cosine --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 1: loss 0.4781 val_acc 0.8716 lr 5.00e-02 10.0s (data 0.1s) 5489 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 2: loss 0.3071 val_acc 0.8820 lr 4.88e-02 9.6s (data 0.1s) 5745 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 3: loss 0.2714 val_acc 0.8962 lr 4.52e-02 9.3s (data 0.1s) 5940 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 4: loss 0.2498 val_acc 0.8924 lr 3.97e-02 9.6s (data 0.1s) 5743 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 5: loss 0.2294 val_acc 0.9052 lr 3.27e-02 9.6s (data 0.1s) 5705 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 6: loss 0.2118 val_acc 0.9090 lr 2.50e-02 9.4s (data 0.1s) 5831 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 7: loss 0.1939 val_acc 0.9052 lr 1.73e-02 9.5s (data 0.1s) 5777 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 8: loss 0.1797 val_acc 0.9088 lr 1.03e-02 9.3s (data 0.1s) 5920 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 9: loss 0.1695 val_acc 0.9092 lr 4.77e-03 9.2s (data 0.1s) 5970 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_cosine] epoch 10: loss 0.1625 val_acc 0.9110 lr 1.22e-03 9.2s (data 0.1s) 5954 samples/s
+{
+  "run_name": "sgd_cosine",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.911,
+  "best_val_acc": 0.911,
+  "throughput_mean": 5807.5415653765385,
+  "epoch_s_mean": 9.47616983372718,
+  "data_s_mean": 0.11176752536557615,
+  "compute_s_mean": 9.364402308361605,
+  "rss_baseline_mb": 447.78125,
+  "rss_peak_mb": 494.0,
+  "rss_increase_mb": 46.21875,
+  "test_acc": 0.9126
+}
+{'run_name': 'sgd_cosine', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.911, 'best_val_acc': 0.911, 'throughput_mean': 5807.5415653765385, 'epoch_s_mean': 9.47616983372718, 'data_s_mean': 0.11176752536557615, 'compute_s_mean': 9.364402308361605, 'rss_baseline_mb': 447.78125, 'rss_peak_mb': 494.0, 'rss_increase_mb': 46.21875, 'test_acc': 0.9126}
+>> train.py --set run_name=sgd_plateau --set train.epochs=10 --set optimizer.name=sgd --set optimizer.lr=0.05 --set scheduler.name=plateau --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 1: loss 0.4781 val_acc 0.8716 lr 5.00e-02 9.2s (data 0.1s) 6000 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 2: loss 0.3073 val_acc 0.8844 lr 5.00e-02 9.1s (data 0.1s) 6026 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 3: loss 0.2745 val_acc 0.8964 lr 5.00e-02 9.1s (data 0.1s) 6033 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 4: loss 0.2591 val_acc 0.8826 lr 5.00e-02 9.1s (data 0.1s) 6029 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 5: loss 0.2455 val_acc 0.9022 lr 5.00e-02 9.1s (data 0.1s) 6014 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 6: loss 0.2373 val_acc 0.8942 lr 5.00e-02 9.0s (data 0.1s) 6084 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 7: loss 0.2272 val_acc 0.8992 lr 5.00e-02 9.4s (data 0.1s) 5879 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 8: loss 0.1828 val_acc 0.9044 lr 1.50e-02 10.0s (data 0.1s) 5494 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 9: loss 0.1746 val_acc 0.9058 lr 1.50e-02 9.6s (data 0.1s) 5715 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[sgd_plateau] epoch 10: loss 0.1715 val_acc 0.9060 lr 1.50e-02 9.7s (data 0.1s) 5679 samples/s
+{
+  "run_name": "sgd_plateau",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.906,
+  "best_val_acc": 0.906,
+  "throughput_mean": 5895.449339081611,
+  "epoch_s_mean": 9.339064200012945,
+  "data_s_mean": 0.11077777943573892,
+  "compute_s_mean": 9.228286420577206,
+  "rss_baseline_mb": 413.46875,
+  "rss_peak_mb": 484.578125,
+  "rss_increase_mb": 71.109375,
+  "test_acc": 0.9078
+}
+{'run_name': 'sgd_plateau', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.906, 'best_val_acc': 0.906, 'throughput_mean': 5895.449339081611, 'epoch_s_mean': 9.339064200012945, 'data_s_mean': 0.11077777943573892, 'compute_s_mean': 9.228286420577206, 'rss_baseline_mb': 413.46875, 'rss_peak_mb': 484.578125, 'rss_increase_mb': 71.109375, 'test_acc': 0.9078}
+>> train.py --set run_name=adam_step --set train.epochs=10 --set optimizer.name=adam --set optimizer.lr=0.001 --set scheduler.name=step --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 9.7s (data 0.1s) 5683 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 2: loss 0.3514 val_acc 0.8764 lr 1.00e-03 9.7s (data 0.1s) 5653 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 3: loss 0.3088 val_acc 0.8826 lr 1.00e-03 9.9s (data 0.1s) 5582 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 4: loss 0.2818 val_acc 0.8862 lr 1.00e-03 10.0s (data 0.1s) 5501 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 5: loss 0.2500 val_acc 0.8962 lr 3.00e-04 9.6s (data 0.1s) 5749 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 6: loss 0.2437 val_acc 0.8984 lr 3.00e-04 9.5s (data 0.1s) 5767 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 7: loss 0.2374 val_acc 0.9012 lr 3.00e-04 9.8s (data 0.1s) 5634 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 8: loss 0.2314 val_acc 0.8974 lr 3.00e-04 9.9s (data 0.1s) 5533 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 9: loss 0.2217 val_acc 0.9034 lr 9.00e-05 10.8s (data 0.1s) 5102 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_step] epoch 10: loss 0.2197 val_acc 0.9044 lr 9.00e-05 10.3s (data 0.1s) 5360 samples/s
+{
+  "run_name": "adam_step",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9044,
+  "best_val_acc": 0.9044,
+  "throughput_mean": 5556.25553797026,
+  "epoch_s_mean": 9.910868091811427,
+  "data_s_mean": 0.11874312427826225,
+  "compute_s_mean": 9.792124967533164,
+  "rss_baseline_mb": 447.890625,
+  "rss_peak_mb": 494.09375,
+  "rss_increase_mb": 46.203125,
+  "test_acc": 0.8997
+}
+{'run_name': 'adam_step', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.9044, 'best_val_acc': 0.9044, 'throughput_mean': 5556.25553797026, 'epoch_s_mean': 9.910868091811427, 'data_s_mean': 0.11874312427826225, 'compute_s_mean': 9.792124967533164, 'rss_baseline_mb': 447.890625, 'rss_peak_mb': 494.09375, 'rss_increase_mb': 46.203125, 'test_acc': 0.8997}
+>> train.py --set run_name=adam_cosine --set train.epochs=10 --set optimizer.name=adam --set optimizer.lr=0.001 --set scheduler.name=cosine --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 10.0s (data 0.1s) 5514 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 2: loss 0.3512 val_acc 0.8752 lr 9.76e-04 9.8s (data 0.1s) 5589 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 3: loss 0.3084 val_acc 0.8844 lr 9.05e-04 9.6s (data 0.1s) 5737 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 4: loss 0.2810 val_acc 0.8858 lr 7.94e-04 10.2s (data 0.1s) 5391 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 5: loss 0.2623 val_acc 0.8946 lr 6.55e-04 10.0s (data 0.1s) 5476 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 6: loss 0.2473 val_acc 0.8954 lr 5.00e-04 10.3s (data 0.1s) 5359 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 7: loss 0.2346 val_acc 0.9026 lr 3.45e-04 9.8s (data 0.1s) 5616 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 8: loss 0.2247 val_acc 0.9038 lr 2.06e-04 10.2s (data 0.1s) 5409 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 9: loss 0.2188 val_acc 0.9032 lr 9.55e-05 12.4s (data 0.2s) 4443 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_cosine] epoch 10: loss 0.2146 val_acc 0.9062 lr 2.45e-05 11.5s (data 0.2s) 4788 samples/s
+{
+  "run_name": "adam_cosine",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9062,
+  "best_val_acc": 0.9062,
+  "throughput_mean": 5332.312755832599,
+  "epoch_s_mean": 10.373670870857314,
+  "data_s_mean": 0.1347521906485781,
+  "compute_s_mean": 10.238918680208736,
+  "rss_baseline_mb": 447.84375,
+  "rss_peak_mb": 494.015625,
+  "rss_increase_mb": 46.171875,
+  "test_acc": 0.9005
+}
+{'run_name': 'adam_cosine', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.9062, 'best_val_acc': 0.9062, 'throughput_mean': 5332.312755832599, 'epoch_s_mean': 10.373670870857314, 'data_s_mean': 0.1347521906485781, 'compute_s_mean': 10.238918680208736, 'rss_baseline_mb': 447.84375, 'rss_peak_mb': 494.015625, 'rss_increase_mb': 46.171875, 'test_acc': 0.9005}
+>> train.py --set run_name=adam_plateau --set train.epochs=10 --set optimizer.name=adam --set optimizer.lr=0.001 --set scheduler.name=plateau --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 10.0s (data 0.1s) 5514 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 2: loss 0.3514 val_acc 0.8764 lr 1.00e-03 10.6s (data 0.1s) 5165 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 3: loss 0.3088 val_acc 0.8826 lr 1.00e-03 10.4s (data 0.1s) 5312 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 4: loss 0.2818 val_acc 0.8862 lr 1.00e-03 10.3s (data 0.1s) 5357 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 5: loss 0.2633 val_acc 0.8944 lr 1.00e-03 9.6s (data 0.1s) 5747 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 6: loss 0.2499 val_acc 0.8998 lr 1.00e-03 10.7s (data 0.1s) 5138 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 7: loss 0.2362 val_acc 0.9032 lr 1.00e-03 11.1s (data 0.1s) 4945 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 8: loss 0.2248 val_acc 0.8992 lr 1.00e-03 10.3s (data 0.1s) 5358 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 9: loss 0.2005 val_acc 0.9062 lr 3.00e-04 9.8s (data 0.1s) 5633 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[adam_plateau] epoch 10: loss 0.1962 val_acc 0.9082 lr 3.00e-04 9.6s (data 0.1s) 5743 samples/s
+{
+  "run_name": "adam_plateau",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9082,
+  "best_val_acc": 0.9082,
+  "throughput_mean": 5391.33852213882,
+  "epoch_s_mean": 10.22442397084087,
+  "data_s_mean": 0.12881201452109964,
+  "compute_s_mean": 10.095611956319772,
+  "rss_baseline_mb": 448.546875,
+  "rss_peak_mb": 494.765625,
+  "rss_increase_mb": 46.21875,
+  "test_acc": 0.9028
+}
+{'run_name': 'adam_plateau', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.9082, 'best_val_acc': 0.9082, 'throughput_mean': 5391.33852213882, 'epoch_s_mean': 10.22442397084087, 'data_s_mean': 0.12881201452109964, 'compute_s_mean': 10.095611956319772, 'rss_baseline_mb': 448.546875, 'rss_peak_mb': 494.765625, 'rss_increase_mb': 46.21875, 'test_acc': 0.9028}
+>> train.py --set run_name=accum_bs256 --set train.epochs=10 --set train.batch_size=256 --set train.accum_steps=1 --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 1: loss 0.6140 val_acc 0.8428 lr 1.00e-03 9.1s (data 0.1s) 6015 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 2: loss 0.3828 val_acc 0.8654 lr 1.00e-03 9.2s (data 0.1s) 6005 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 3: loss 0.3392 val_acc 0.8768 lr 1.00e-03 9.9s (data 0.1s) 5581 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 4: loss 0.3099 val_acc 0.8802 lr 1.00e-03 9.0s (data 0.1s) 6092 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 5: loss 0.2926 val_acc 0.8844 lr 1.00e-03 9.2s (data 0.1s) 6009 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 6: loss 0.2764 val_acc 0.8866 lr 1.00e-03 9.2s (data 0.1s) 5951 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 7: loss 0.2611 val_acc 0.8942 lr 1.00e-03 9.6s (data 0.1s) 5749 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 8: loss 0.2492 val_acc 0.8932 lr 1.00e-03 9.3s (data 0.1s) 5930 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 9: loss 0.2423 val_acc 0.9024 lr 1.00e-03 9.1s (data 0.1s) 6031 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs256] epoch 10: loss 0.2334 val_acc 0.9014 lr 1.00e-03 8.9s (data 0.1s) 6157 samples/s
+{
+  "run_name": "accum_bs256",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9014,
+  "best_val_acc": 0.9024,
+  "throughput_mean": 5951.95210631112,
+  "epoch_s_mean": 9.247605883423239,
+  "data_s_mean": 0.08215271362569183,
+  "compute_s_mean": 9.165453169797548,
+  "rss_baseline_mb": 447.9375,
+  "rss_peak_mb": 533.15625,
+  "rss_increase_mb": 85.21875,
+  "test_acc": 0.8964
+}
+{'run_name': 'accum_bs256', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.9014, 'best_val_acc': 0.9024, 'throughput_mean': 5951.95210631112, 'epoch_s_mean': 9.247605883423239, 'data_s_mean': 0.08215271362569183, 'compute_s_mean': 9.165453169797548, 'rss_baseline_mb': 447.9375, 'rss_peak_mb': 533.15625, 'rss_increase_mb': 85.21875, 'test_acc': 0.8964}
+>> train.py --set run_name=accum_bs64x4 --set train.epochs=10 --set train.batch_size=64 --set train.accum_steps=4 --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 1: loss 0.6140 val_acc 0.8424 lr 1.00e-03 10.1s (data 0.2s) 5436 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 2: loss 0.3828 val_acc 0.8650 lr 1.00e-03 9.7s (data 0.2s) 5659 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 3: loss 0.3393 val_acc 0.8766 lr 1.00e-03 9.7s (data 0.2s) 5674 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 4: loss 0.3099 val_acc 0.8798 lr 1.00e-03 9.8s (data 0.2s) 5635 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 5: loss 0.2926 val_acc 0.8850 lr 1.00e-03 10.4s (data 0.2s) 5288 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 6: loss 0.2764 val_acc 0.8862 lr 1.00e-03 10.5s (data 0.2s) 5233 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 7: loss 0.2612 val_acc 0.8952 lr 1.00e-03 10.5s (data 0.2s) 5255 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 8: loss 0.2492 val_acc 0.8940 lr 1.00e-03 10.1s (data 0.2s) 5462 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 9: loss 0.2422 val_acc 0.9030 lr 1.00e-03 10.0s (data 0.2s) 5518 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[accum_bs64x4] epoch 10: loss 0.2333 val_acc 0.9010 lr 1.00e-03 10.1s (data 0.2s) 5431 samples/s
+{
+  "run_name": "accum_bs64x4",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.901,
+  "best_val_acc": 0.903,
+  "throughput_mean": 5459.148611742055,
+  "epoch_s_mean": 10.083089554146863,
+  "data_s_mean": 0.20886036176234485,
+  "compute_s_mean": 9.874229192384519,
+  "rss_baseline_mb": 448.21875,
+  "rss_peak_mb": 537.46875,
+  "rss_increase_mb": 89.25,
+  "test_acc": 0.8964
+}
+{'run_name': 'accum_bs64x4', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.901, 'best_val_acc': 0.903, 'throughput_mean': 5459.148611742055, 'epoch_s_mean': 10.083089554146863, 'data_s_mean': 0.20886036176234485, 'compute_s_mean': 9.874229192384519, 'rss_baseline_mb': 448.21875, 'rss_peak_mb': 537.46875, 'rss_increase_mb': 89.25, 'test_acc': 0.8964}
+>> train.py --set run_name=resume_full --set train.epochs=10 --set scheduler.name=cosine --set data.num_workers=1
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 9.5s (data 0.1s) 5781 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 2: loss 0.3512 val_acc 0.8752 lr 9.76e-04 9.7s (data 0.1s) 5642 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 3: loss 0.3084 val_acc 0.8844 lr 9.05e-04 10.0s (data 0.1s) 5516 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 4: loss 0.2810 val_acc 0.8858 lr 7.94e-04 10.7s (data 0.4s) 5135 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 5: loss 0.2623 val_acc 0.8946 lr 6.55e-04 10.0s (data 0.1s) 5496 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 6: loss 0.2473 val_acc 0.8954 lr 5.00e-04 9.9s (data 0.1s) 5558 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 7: loss 0.2346 val_acc 0.9026 lr 3.45e-04 10.0s (data 0.1s) 5523 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 8: loss 0.2247 val_acc 0.9038 lr 2.06e-04 9.9s (data 0.1s) 5528 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 9: loss 0.2188 val_acc 0.9032 lr 9.55e-05 10.3s (data 0.1s) 5352 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_full] epoch 10: loss 0.2146 val_acc 0.9062 lr 2.45e-05 9.8s (data 0.1s) 5593 samples/s
+{
+  "run_name": "resume_full",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9062,
+  "best_val_acc": 0.9062,
+  "throughput_mean": 5512.424882508088,
+  "epoch_s_mean": 9.986445062421263,
+  "data_s_mean": 0.14547325063031166,
+  "compute_s_mean": 9.84097181179095,
+  "rss_baseline_mb": 448.15625,
+  "rss_peak_mb": 500.171875,
+  "rss_increase_mb": 52.015625,
+  "test_acc": 0.9005
+}
+{'run_name': 'resume_full', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.9062, 'best_val_acc': 0.9062, 'throughput_mean': 5512.424882508088, 'epoch_s_mean': 9.986445062421263, 'data_s_mean': 0.14547325063031166, 'compute_s_mean': 9.84097181179095, 'rss_baseline_mb': 448.15625, 'rss_peak_mb': 500.171875, 'rss_increase_mb': 52.015625, 'test_acc': 0.9005}
+>> train.py --set run_name=resume_interrupted --set train.epochs=10 --set scheduler.name=cosine --set data.num_workers=1 --set train.stop_after_epoch=3
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 1: loss 0.5321 val_acc 0.8474 lr 1.00e-03 9.8s (data 0.1s) 5606 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 2: loss 0.3512 val_acc 0.8752 lr 9.76e-04 9.6s (data 0.1s) 5713 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 3: loss 0.3084 val_acc 0.8844 lr 9.05e-04 9.6s (data 0.1s) 5720 samples/s
+[resume_interrupted] simulated interruption after epoch 3
+{
+  "run_name": "resume_interrupted",
+  "stopped_early": true,
+  "epochs_done": 3,
+  "final_val_acc": 0.8844,
+  "best_val_acc": 0.8844,
+  "throughput_mean": 5680.080915683026,
+  "epoch_s_mean": 9.683784972333038,
+  "data_s_mean": 0.1205436597423007,
+  "compute_s_mean": 9.563241312590739,
+  "rss_baseline_mb": 448.140625,
+  "rss_peak_mb": 494.40625,
+  "rss_increase_mb": 46.265625
+}
+{'run_name': 'resume_interrupted', 'stopped_early': True, 'epochs_done': 3, 'final_val_acc': 0.8844, 'best_val_acc': 0.8844, 'throughput_mean': 5680.080915683026, 'epoch_s_mean': 9.683784972333038, 'data_s_mean': 0.1205436597423007, 'compute_s_mean': 9.563241312590739, 'rss_baseline_mb': 448.140625, 'rss_peak_mb': 494.40625, 'rss_increase_mb': 46.265625}
+>> train.py --set run_name=resume_interrupted --set train.epochs=10 --set scheduler.name=cosine --set data.num_workers=1 --set train.resume=../results/checkpoints/resume_interrupted/last.pt
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] resumed from ../results/checkpoints/resume_interrupted/last.pt at epoch 4
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 4: loss 0.2810 val_acc 0.8858 lr 7.94e-04 9.5s (data 0.1s) 5769 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 5: loss 0.2623 val_acc 0.8946 lr 6.55e-04 9.7s (data 0.1s) 5691 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 6: loss 0.2473 val_acc 0.8954 lr 5.00e-04 9.8s (data 0.1s) 5622 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 7: loss 0.2346 val_acc 0.9026 lr 3.45e-04 10.0s (data 0.1s) 5474 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 8: loss 0.2247 val_acc 0.9038 lr 2.06e-04 10.1s (data 0.1s) 5447 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 9: loss 0.2188 val_acc 0.9032 lr 9.55e-05 9.8s (data 0.1s) 5591 samples/s
+/Users/kunashemutabeni/machine-learning-systems-labs/.venv/lib/python3.11/site-packages/torch/cuda/__init__.py:56: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[resume_interrupted] epoch 10: loss 0.2146 val_acc 0.9062 lr 2.45e-05 9.8s (data 0.1s) 5640 samples/s
+{
+  "run_name": "resume_interrupted",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9062,
+  "best_val_acc": 0.9062,
+  "throughput_mean": 5627.224521530914,
+  "epoch_s_mean": 9.776977154263296,
+  "data_s_mean": 0.12073952632490545,
+  "compute_s_mean": 9.65623762793839,
+  "rss_baseline_mb": 446.015625,
+  "rss_peak_mb": 537.6875,
+  "rss_increase_mb": 91.671875,
+  "test_acc": 0.9005
+}
+{'run_name': 'resume_interrupted', 'stopped_early': False, 'epochs_done': 10, 'final_val_acc': 0.9062, 'best_val_acc': 0.9062, 'throughput_mean': 5627.224521530914, 'epoch_s_mean': 9.776977154263296, 'data_s_mean': 0.12073952632490545, 'compute_s_mean': 9.65623762793839, 'rss_baseline_mb': 446.015625, 'rss_peak_mb': 537.6875, 'rss_increase_mb': 91.671875, 'test_acc': 0.9005}

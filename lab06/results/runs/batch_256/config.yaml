@@ -1,0 +1,32 @@
+seed: 42
+run_name: batch_256
+data:
+  root: ../../data
+  val_size: 5000
+  num_workers: 1
+  persistent_workers: true
+model:
+  name: CNN
+train:
+  epochs: 5
+  batch_size: 256
+  accum_steps: 1
+  device: cpu
+  stop_after_epoch: null
+  resume: null
+optimizer:
+  name: adam
+  lr: 0.001
+  momentum: 0.9
+  weight_decay: 0.0
+scheduler:
+  name: none
+  step_size: 4
+  gamma: 0.3
+  factor: 0.3
+  patience: 1
+checkpoint:
+  dir: ../results/checkpoints
+mlflow:
+  tracking_uri: ../../mlruns
+  experiment: lab06

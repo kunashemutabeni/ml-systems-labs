@@ -1,0 +1,15 @@
+{
+  "run_name": "sgd_step",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9094,
+  "best_val_acc": 0.9104,
+  "throughput_mean": 5373.093057321329,
+  "epoch_s_mean": 10.409651041706093,
+  "data_s_mean": 0.12544115046039223,
+  "compute_s_mean": 10.2842098912457,
+  "rss_baseline_mb": 448.328125,
+  "rss_peak_mb": 501.65625,
+  "rss_increase_mb": 53.328125,
+  "test_acc": 0.9107
+}

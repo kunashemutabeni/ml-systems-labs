@@ -1,0 +1,15 @@
+{
+  "run_name": "accum_bs256",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9014,
+  "best_val_acc": 0.9024,
+  "throughput_mean": 6158.6868567011,
+  "epoch_s_mean": 8.95755444583483,
+  "data_s_mean": 0.2683800941566005,
+  "compute_s_mean": 8.68917435167823,
+  "rss_baseline_mb": 447.953125,
+  "rss_peak_mb": 575.0625,
+  "rss_increase_mb": 127.109375,
+  "test_acc": 0.8964
+}

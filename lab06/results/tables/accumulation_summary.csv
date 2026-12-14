@@ -1,0 +1,3 @@
+run,test_acc,throughput_mean,rss_increase_mb
+accum_bs256,0.8964,6158.6869,127.1094
+accum_bs64x4,0.8964,5674.0102,99.9375

@@ -1,0 +1,3 @@
+model,Cloud,Edge,Mobile,TinyML
+Logistic Regression,yes,yes,yes,no (memory)
+Random Forest,yes,yes,yes,"no (memory, size)"

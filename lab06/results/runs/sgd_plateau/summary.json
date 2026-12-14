@@ -1,0 +1,15 @@
+{
+  "run_name": "sgd_plateau",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.906,
+  "best_val_acc": 0.906,
+  "throughput_mean": 5895.449339081611,
+  "epoch_s_mean": 9.339064200012945,
+  "data_s_mean": 0.11077777943573892,
+  "compute_s_mean": 9.228286420577206,
+  "rss_baseline_mb": 413.46875,
+  "rss_peak_mb": 484.578125,
+  "rss_increase_mb": 71.109375,
+  "test_acc": 0.9078
+}

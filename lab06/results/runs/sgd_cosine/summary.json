@@ -1,0 +1,15 @@
+{
+  "run_name": "sgd_cosine",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.911,
+  "best_val_acc": 0.911,
+  "throughput_mean": 5807.5415653765385,
+  "epoch_s_mean": 9.47616983372718,
+  "data_s_mean": 0.11176752536557615,
+  "compute_s_mean": 9.364402308361605,
+  "rss_baseline_mb": 447.78125,
+  "rss_peak_mb": 494.0,
+  "rss_increase_mb": 46.21875,
+  "test_acc": 0.9126
+}

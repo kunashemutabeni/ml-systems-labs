@@ -1,0 +1,15 @@
+{
+  "run_name": "accum_bs64x4",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.901,
+  "best_val_acc": 0.903,
+  "throughput_mean": 5674.010160375056,
+  "epoch_s_mean": 9.723816249985248,
+  "data_s_mean": 0.3779982820386067,
+  "compute_s_mean": 9.34581796794664,
+  "rss_baseline_mb": 447.96875,
+  "rss_peak_mb": 547.90625,
+  "rss_increase_mb": 99.9375,
+  "test_acc": 0.8964
+}

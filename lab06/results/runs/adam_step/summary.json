@@ -1,0 +1,15 @@
+{
+  "run_name": "adam_step",
+  "stopped_early": false,
+  "epochs_done": 10,
+  "final_val_acc": 0.9044,
+  "best_val_acc": 0.9044,
+  "throughput_mean": 5556.25553797026,
+  "epoch_s_mean": 9.910868091811427,
+  "data_s_mean": 0.11874312427826225,
+  "compute_s_mean": 9.792124967533164,
+  "rss_baseline_mb": 447.890625,
+  "rss_peak_mb": 494.09375,
+  "rss_increase_mb": 46.203125,
+  "test_acc": 0.8997
+}

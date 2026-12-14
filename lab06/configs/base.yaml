@@ -1,0 +1,42 @@
+# Lab 6 base config: the Lab 3 CNN on Fashion-MNIST.
+# Every run is this file plus a few --set overrides (see run_studies.py).
+
+seed: 42
+run_name: base
+
+data:
+  root: ../../data            # relative to lab06/src
+  val_size: 5000
+  num_workers: 0
+  persistent_workers: false
+
+model:
+  name: CNN                   # MLP | CNN | Attention (from lab03/src/models.py)
+
+train:
+  epochs: 10
+  batch_size: 128
+  accum_steps: 1              # gradient accumulation: optimizer step every N batches
+  device: cpu
+  stop_after_epoch: null      # set to an int to simulate a crash after that epoch
+  resume: null                # path to a checkpoint to continue from
+
+optimizer:
+  name: adam                  # adam | sgd
+  lr: 0.001
+  momentum: 0.9               # sgd only
+  weight_decay: 0.0
+
+scheduler:
+  name: none                  # none | step | cosine | plateau
+  step_size: 4                # step
+  gamma: 0.3                  # step
+  factor: 0.3                 # plateau
+  patience: 1                 # plateau
+
+checkpoint:
+  dir: ../results/checkpoints # one sub-folder per run_name
+
+mlflow:
+  tracking_uri: ../../mlruns  # relative to lab06/src; mlruns/ is git-ignored
+  experiment: lab06
