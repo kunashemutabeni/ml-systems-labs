@@ -1,16 +1,8 @@
 # Machine Learning Systems Labs
 
-My labs and project for the Machine Learning Systems course.
+My labs for Machine Learning Systems
 
-## Getting started
 
-You need Python 3.11.8. Then run:
-
-```bash
-python3.11 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
 
 ## What's in here
 
