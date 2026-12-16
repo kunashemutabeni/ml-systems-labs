@@ -33,7 +33,7 @@
   "normalize_mean": 0.286,
   "normalize_std": 0.353,
   "lab8_test_accuracy": 0.8865,
-  "regression_threshold": 0.99,
+  "regression_threshold": 0.8665,
   "labels": [
     "T-shirt/top",
     "Trouser",
